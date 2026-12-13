@@ -64,3 +64,18 @@ if(!p)
 
 
 // https://codeforces.com/problemset/problem/1097/B?utm
+// subSum+=arr[i];
+// func(.., subSum, ...);
+// subSum -= arr[i];
+
+// for simplification from O(n*2^n) to O(2^n) avoiding the un-necessary loop for recounting the subSum 
+
+// or
+
+// func(..., subSum + arr[i], ...);
+// since values are passed by value and not by reference
+
+
+// selected serves no real pupose as of for this question
+//can be removed entirely
+//even final sum can be removed
