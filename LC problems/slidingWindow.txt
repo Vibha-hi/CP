@@ -1,0 +1,19 @@
+class Solution {
+public:
+    int lengthOfLongestSubstring(string s) {
+        map<int, int> mpp;
+        int l=0, r=0, maxLen=0;
+        while(r<s.length()){
+            if(mpp[s[r]])
+            {
+                mpp[s[l]]=0;
+                l++;
+                continue;
+            }
+            maxLen=max(maxLen, r-l+1);
+            mpp[s[r]]=r+1;
+            r++;
+        }
+        return maxLen;
+    }
+};
